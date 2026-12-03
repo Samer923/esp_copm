@@ -1,20 +1,20 @@
 
 #include "myGPIO.h"
 
-void led_aan(LED_PIN)
+void led_aan(gpio_num_t LED_PIN)
 {
     gpio_reset_pin(LED_PIN);
     gpio_set_direction(LED_PIN, GPIO_MODE_OUTPUT);
     gpio_set_level(LED_PIN, 1);
 }
 
-void led_uit(LED_PIN)
+void led_uit(gpio_num_t LED_PIN)
 {
     gpio_reset_pin(LED_PIN);
     gpio_set_direction(LED_PIN, GPIO_MODE_OUTPUT);
     gpio_set_level(LED_PIN, 0);
 }
-void teller(BUTTON_PIN, LED_PIN)
+void teller(gpio_num_t BUTTON_PIN, gpio_num_t LED_PIN)
 {
     
     //___SETUP__________________________________________________
